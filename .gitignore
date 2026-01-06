@@ -1,0 +1,43 @@
+# =========================
+# Global (root / all apps)
+# =========================
+node_modules/
+**/node_modules/
+
+.env
+**/.env
+.env.*
+**/.env.*
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+# =========================
+# React / CRA
+# =========================
+client/build/
+client/.cache/
+client/.env
+client/.env.*
+
+# =========================
+# Server
+# =========================
+server/.env
+server/.env.*
+server/coverage/
+
+# =========================
+# Misc
+# =========================
+dist/
+coverage/
